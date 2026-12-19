@@ -36,3 +36,15 @@
 ## Releases
 
 加密安装包在 Releases：最新 `v1.0.0-locked`。
+
+---
+
+## 公开文档
+
+只公开无害的项目结构、界面分工、数据模型与通用接口抽象；不包含服务端接口、认证凭证、考试/风控、字体解码、上传与提交实现。
+
+- [文档目录](docs/README.md)
+- [项目结构](docs/project-structure.md)
+- [界面分工](docs/ui-screens.md)
+- [数据模型](docs/data-model.md)
+- [通用接口](docs/interfaces.md)
